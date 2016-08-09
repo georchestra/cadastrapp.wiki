@@ -20,10 +20,14 @@ Depuis la fenêtre de sélection, il faut :
 
 ![selection_parcelle](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/selection_parcelle.png)
 
+
 Les informations affichées dépendent du niveau d'habilitation de l'utilisateur.
 
-> **Note:**
-> Par défaut le module cadastrapp est en mode "**Affichage des données cadastrales**" uniquement, il est nécessaire de cocher "unit. fonc." pour avoir également les informations sur les unités foncières.
+> **Notes :** 
+
+> 1. Si aucune parcelle n'est sélectionnée dans la fenêtre "**Sélection de parcelles**", le bouton "Fiche d'info parcelle(s)" n'a aucun effet.
+
+> 2. Par défaut le module cadastrapp est en mode "**Affichage des données cadastrales**" uniquement, il est nécessaire de cocher "**unit. fonc.**" pour avoir également les informations sur les unités foncières.
 
 
 [Page suivante : <i>Fiche de données foncières</i>][goto]
