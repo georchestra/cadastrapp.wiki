@@ -22,34 +22,42 @@ Lorsque ces champs sont remplis, une seconde parcelle dans la même commune peut
 
 ### Recherche par adresse cadastrale
 
+Cliquer sur l’onglet "**Adresse cadastrale**".
+
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_adresse.png)
 
 
-Cliquer sur l’onglet "**Adresse cadastrale**".
 * Entrer le nom de la commune ou son code INSEE (sur 6 chiffres) 
 * Commencer à saisir le nom de la rue ou éventuellement lieu dit et sélectionner le dans la liste déroulante
 * Entrer le numéro, le complément (bis, ter,…)
 
 ### Recherche par identifiant cadastral
+Cliquer sur l’onglet "**identifiant cadastral**".
+
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_identifiant.png)
 
-Cliquer sur l’onglet "**identifiant cadastral**".
+
 L’identifiant cadastral se compose de 19 caractères alphanumériques 
 Saisir cet identifiant dans le champ correspondant.
 
 ### Recherche par lot
+
 Cliquer sur l’onglet "**lot**".
+
+![Recherche parcelles par lot](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_lot.png)
+
 Pour cet onglet il est possible : 
 * soit de saisir plusieurs identifiants cadastraux séparés par des virgules
 * soit à partir d’un fichier au format .csv (avec la liste des identifiants cadastraux séparés par des virgules) en cliquant sur "**Ouvrir fichier**" pour naviguer jusqu'au répertoire contenant le fichier .csv
 
-Pour les quatre onglets noter que:
-Le bouton "**Rechercher**" reste grisé tant que les champs obligatoires ne sont pas renseignés.
-
-Cliquer sur "**Rechercher**" pour lancer la recherche. Le résultat est affiché dans la fenêtre "**Sélection de parcelles**" et sur la carte la parcelle est colorée en jaune.
-Cliquer sur "**Effacer**" pour supprimer les informations saisies dans l'onglet
-Cliquer sur "**Fermer**" pour arrêter la recherche,  et fermer la fenêtre
+>**Notes**: 
+>
+>Pour les quatre onglets, le bouton "**Rechercher**" reste grisé tant que les champs obligatoires ne sont pas renseignés.
+>
+>* Cliquer sur "**Rechercher**" pour lancer la recherche. Le résultat est affiché dans la fenêtre "**Sélection de parcelles**" et sur la carte la parcelle est colorée en jaune.
+>* Cliquer sur "**Effacer**" pour supprimer les informations saisies dans l'onglet
+>* Cliquer sur "**Fermer**" pour arrêter la recherche,  et fermer la fenêtre
 
 
  
