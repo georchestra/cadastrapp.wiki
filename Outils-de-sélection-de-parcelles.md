@@ -36,6 +36,7 @@ Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/b
 
 Quelque soit la méthode choisie, les parcelles sélectionnées sont listées dans la fenêtre "**Sélection de parcelles**"
 ![Fenêtre de sélection des parcelles](https://github.com/georchestra/cadastrapp/raw/master/wiki/images/selection_parcelle.png)
+
 Il est possible de : 
 * Zoomer sur l'ensemble des parcelles listées : "**Zoom liste**"
 * Zoomer sur une parcelle sélectionnée (mise en surbrillance) dans cette liste : "**Zoom sélection**"
