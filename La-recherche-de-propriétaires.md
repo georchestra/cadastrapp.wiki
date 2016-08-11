@@ -2,16 +2,25 @@
 
 La recherche de propriétaires est accessible à partir du bouton "**Propriétaire**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre ou du menu "Recherches avancées". 
 
-La recherche s'effectue par "nom d'usage ou naissance" ou par "compte propriétaire":
+La recherche de propriétaire peut se faire :
+
+* par nom d'usage ou naissance
+* par compte propriétaire
+* par lot
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_proprietaires.png)
 
 ### Recherche par nom d'usage ou de naissance
-Sélectionner l'onglet "nom d'usage ou naissance. La fenêtre suivante apparait:
+Par défaut la recherche de propriétaire s’effectue par nom d'usage ou naissance et la fenêtre s'ouvre sur l’onglet "**Nom Usage ou Naissance**". La fenêtre suivante apparait:
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_proprietaire_nom.png)
 
-Entrer la ville (ou code commune), le nom et le prénom du propriétaire puis effectuer la recherche.
+
+* Entrer le nom de la commune ou son code INSEE (sur 6 chiffres)
+* Saisir le nom et le prénom du propriétaire
+* Cliquer sur "**Rechercher**" pour lancer la recherche
+
+
 
 La liste des propriétaires correspondant s'affiche alors.
 
