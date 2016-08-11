@@ -1,5 +1,5 @@
 ## La recherche de parcelles
-La recherche de parcelles s’effectue en appuyant sur le bouton "Parcelle" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre. La fenêtre « Recherche des parcelles » s’ouvre.
+La recherche de parcelles s’effectue en appuyant sur le bouton "**Parcelle**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre. La fenêtre "**Recherche des parcelles**" s’ouvre.
 
 La recherche de parcelles peut se faire :
 -	par Référence cadastrale
@@ -8,15 +8,13 @@ La recherche de parcelles peut se faire :
 -	par Lot
 
 ### Recherche par référence cadastrale
-Par défaut la recherche de parcelle s’effectue par référence cadastrale (mettre à jour la capture d'écran)
-![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.png)
-Cliquer sur l’onglet « Référence»
-Entrer le nom de la commune ou son code INSEE (sur 6 chiffres). 
-Sélectionner sous le champ « Section » la section désirée, ainsi que sous le champ « Parcelle » la parcelle désirée.
+Par défaut la recherche de parcelle s’effectue par référence cadastrale et la fenêtre s'ouvre sur l’onglet "**Référence**"
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.PNG)
+* Entrer le nom de la commune ou son code INSEE (sur 6 chiffres) 
+* Cliquer sous le champ "**Section**" et choisir la section désirée
+* Cliquer sous le champ "**Parcelle**" et choisir le numéro de la parcelle désirée
 
-Lorsque ces champs sont remplis, une seconde parcelle (dans la même commune) peut être recherchée  en cliquant sous la ligne « section « parcelle », cela de la même manière, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
-
-Pour cet onglet il est possible également d’effectuer la recherche de parcelles à partir d’un fichier Excel au format .csv .
+Lorsque ces champs sont remplis, une seconde parcelle dans la même commune peut être recherchée en cliquant sous la ligne "section | parcelle", et en sélectionnant la section et le numéro de parcelle, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
 
 
 
@@ -25,23 +23,31 @@ Pour cet onglet il est possible également d’effectuer la recherche de parcell
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_adresse.png)
 
 
-Cliquer sur l’onglet « Adresse cadastrale ».
-Entrer le nom de la commune ou son code INSEE. 
-Entrer le numéro, le complément (bis, ter,…), le nom de la rue, et éventuellement le champ « lieu dit »
+Cliquer sur l’onglet "**Adresse cadastrale**".
+* Entrer le nom de la commune ou son code INSEE (sur 6 chiffres) 
+* Commencer à saisir le nom de la rue ou éventuellement lieu dit et sélectionner le dans la liste déroulante
+* Entrer le numéro, le complément (bis, ter,…)
 
 ### Recherche par identifiant cadastral
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_identifiant.png)
 
+Cliquer sur l’onglet "**identifiant cadastral**".
 L’identifiant cadastral se compose de 19 caractères alphanumériques 
-Cliquer sur l’onglet « identifiant cadastral ». Entrer cet identifiant dans le champ correspondant.
+Saisir cet identifiant dans le champ correspondant.
 
+### Recherche par lot
+Cliquer sur l’onglet "**lot**".
+Pour cet onglet il est possible : 
+* soit de saisir plusieurs identifiants cadastraux séparés par des virgules
+* soit à partir d’un fichier au format .csv (avec la liste des identifiants cadastraux séparés par des virgules) en cliquant sur "**Ouvrir fichier**" pour naviguer jusqu'au répertoire contenant le fichier .csv
 
-Pour les trois onglets notez que:
-Le bouton « rechercher » reste gris tant que les champs obligatoires ne sont pas renseignés.
+Pour les quatre onglets noter que:
+Le bouton "**Rechercher**" reste grisé tant que les champs obligatoires ne sont pas renseignés.
 
-Cliquer sur « rechercher » pour lancer la recherche. Une fenêtre de résultat de sélection de parcelles s’ouvre alors.
-Cliquer sur « annuler » pour annuler la recherche,  et fermer la fenêtre
+Cliquer sur "**Rechercher**" pour lancer la recherche. Le résultat est affiché dans la fenêtre "**Sélection de parcelles**" et sur la carte la parcelle est colorée en jaune.
+Cliquer sur "**Effacer**" pour supprimer les informations saisies dans l'onglet
+Cliquer sur "**Fermer**" pour arreter la recherche,  et fermer la fenêtre
 
 
  
