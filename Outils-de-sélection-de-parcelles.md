@@ -1,5 +1,5 @@
 
-La sélection de parcelles peut s'effectuer de différentes manières:
+La sélection de parcelles peut s'effectuer de différentes manières :
 
 ## L’outil Point :
 A partir de la barre d’outils, l’action d’appuyer sur le bouton « **Point** » dont l’icône est ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/point.PNG), puis de cliquer sur la carte permet de sélectionner la parcelle. Celle-ci se colore en jaune. La fenêtre « **sélection de parcelle** » s’ouvre.
@@ -31,6 +31,18 @@ L’ensemble des parcelles traversées ou contenues par le polygone sont sélect
 >_Note : Il est possible ensuite de cliquer sur d’autres parcelles (avec les outils point, ligne ou polygone) pour les ajouter à la liste.(fenêtre résultat)_
 
 Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) pour désactiver la sélection par polygone et se déplacer dans la carte.
+
+## La fenêtre de résultat :
+
+Quelque soit la méthode choisie, les parcelles sélectionnées sont listées dans la fenêtre "**Sélection de parcelles**"
+![Fenêtre de sélection des parcelles](https://github.com/georchestra/cadastrapp/raw/master/wiki/images/selection_parcelle.png)
+Il est possible de : 
+* Zoomer sur l'ensemble des parcelles listées : "**Zoom liste**"
+* Zoomer sur une parcelle sélectionnée (mise en surbrillance) dans cette liste : "**Zoom sélection**"
+* Ôter une parcelle (ou plusieurs) sélectionnée(s) de la liste : "**Enlever parcelle(s)**"
+* Afficher la fiche d'information de parcelle(s) sélectionnée(s) dans la liste :  "**Fiche d'info parcelle(s)**"
+* Exporter une (ou plusieurs) parcelle(s) sélectionnée(s) dans la liste au format csv : "**Exporter sélection**"
+* Fermer la fenêtre listant les résultats et enlever toutes les sélections : "**Fermer**"
 
 [Page suivante : <i>Affichage des données cadastrales et/ou foncières</i>][goto]
 
