@@ -1,6 +1,7 @@
 ## La recherche de propriétaires
 
-La recherche de propriétaires est accessible à partir du bouton "Propriétaire" ou du menu "Recherches avancées". 
+La recherche de propriétaires est accessible à partir du bouton "**Propriétaire**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre ou du menu "Recherches avancées". 
+
 La recherche s'effectue par "nom d'usage ou naissance" ou par "compte propriétaire":
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_proprietaires.png)
