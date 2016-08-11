@@ -9,7 +9,9 @@ La recherche de parcelles peut se faire :
 
 ### Recherche par référence cadastrale
 Par défaut la recherche de parcelle s’effectue par référence cadastrale et la fenêtre s'ouvre sur l’onglet "**Référence**"
+
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.PNG)
+
 * Entrer le nom de la commune ou son code INSEE (sur 6 chiffres) 
 * Cliquer sous le champ "**Section**" et choisir la section désirée
 * Cliquer sous le champ "**Parcelle**" et choisir le numéro de la parcelle désirée
@@ -47,7 +49,7 @@ Le bouton "**Rechercher**" reste grisé tant que les champs obligatoires ne sont
 
 Cliquer sur "**Rechercher**" pour lancer la recherche. Le résultat est affiché dans la fenêtre "**Sélection de parcelles**" et sur la carte la parcelle est colorée en jaune.
 Cliquer sur "**Effacer**" pour supprimer les informations saisies dans l'onglet
-Cliquer sur "**Fermer**" pour arreter la recherche,  et fermer la fenêtre
+Cliquer sur "**Fermer**" pour arrêter la recherche,  et fermer la fenêtre
 
 
  
