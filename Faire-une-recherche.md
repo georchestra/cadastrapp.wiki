@@ -16,7 +16,7 @@ Par défaut la recherche de parcelle s’effectue par référence cadastrale et 
 * Cliquer sous le champ "**Section**" et choisir la section désirée
 * Cliquer sous le champ "**Parcelle**" et choisir le numéro de la parcelle désirée
 
-Lorsque ces champs sont remplis, une seconde parcelle dans la même commune peut être recherchée en cliquant sous la ligne "section | parcelle", et en sélectionnant la section et le numéro de parcelle, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
+Lorsque ces champs sont remplis, une seconde parcelle dans la même commune peut être recherchée en cliquant sous la ligne "**section | parcelle**", et en sélectionnant la section et le numéro de parcelle, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
 
 
 
@@ -38,12 +38,13 @@ Cliquer sur l’onglet "**identifiant cadastral**".
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_identifiant.png)
 
 
-L’identifiant cadastral se compose de 19 caractères alphanumériques 
+L’identifiant cadastral se compose de 19 caractères alphanumériques.
+
 Saisir cet identifiant dans le champ correspondant.
 
 ### Recherche par lot
 
-Cliquer sur l’onglet "**lot**".
+Cliquer sur l’onglet "**Lot**".
 
 ![Recherche parcelles par lot](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_lot.png)
 
