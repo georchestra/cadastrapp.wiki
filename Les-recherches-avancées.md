@@ -1,4 +1,4 @@
-Ce menu de la barre d 'outil cadastrap, permet d'accéder  : 
+Ce menu de la barre d'outil cadastrap, permet d'accéder  : 
 * à la recherche de parcelles : par référence, par adresse cadastrale, par identifiant cadastral et par lot
 * à la recherche de propriétaire : par nom, par compte et par lot
 * à la recherche de lots de copropriété
