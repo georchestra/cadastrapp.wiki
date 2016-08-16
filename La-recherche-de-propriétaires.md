@@ -38,8 +38,11 @@ La fenêtre suivante s'ouvre :
 * Cliquer sur "**Rechercher**" pour lancer la recherche
 
 >Note : 
+>
 >Plusieurs comptes propriétaires peuvent être ajoutés les uns en dessous des autres dans le champ propriétaire, avant d'effectuer une recherche
+>
 >Lorsqu'il n'y a qu'un seul propriétaire pour le compte, la liste des parcelles est affichée directement
+>
 >Lorsqu'il y a plusieurs propriétaires pour le compte, la liste des propriétaires est affichée 
 
 ### Recherche par lot 
@@ -51,6 +54,7 @@ La fenêtre suivante s'ouvre :
 Elle permet de charger un fichier avec l'extension .csv contenant une liste de compte communaux. Le fichier .cvs contient une liste de valeurs séparées soit par un espace, soit par une virgule, soit par un point virgule.
 
 >Note : 
+>
 >Cette recherche affiche la liste des parcelles uniquement pour les comptes ayant un seul propriétaire
 
-
+[Page suivante](https://github.com/georchestra/cadastrapp/wiki/Les-recherches-avanc%C3%A9es)
