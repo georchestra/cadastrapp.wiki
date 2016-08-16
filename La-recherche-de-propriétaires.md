@@ -57,4 +57,6 @@ Elle permet de charger un fichier avec l'extension .csv contenant une liste de c
 >
 >Cette recherche affiche la liste des parcelles uniquement pour les comptes ayant un seul propriétaire
 
-[Page suivante](https://github.com/georchestra/cadastrapp/wiki/Les-recherches-avanc%C3%A9es)
+[Page suivante : <i>Les recherches avancées</i>][goto]
+
+[goto]:https://github.com/georchestra/cadastrapp/wiki/Les-recherches-avanc%C3%A9es
