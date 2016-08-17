@@ -1,10 +1,10 @@
-Les documents éditables sont :
+Depuis ce module de consultation du cadastre, il est possible de générer les documents suivant :
 
 *     le bordereau parcellaire
 *     le relevé de propriété
 *     la fiche d'information d'unité foncière
-*     la liste des propriétaires
-*     le plan de situation
+
+
 
 ## Le bordereau parcellaire
 Ce document est généré à partir :
@@ -21,14 +21,8 @@ Ce document est généré à partir :
 
 Il n'y a pas de document pdf généré. Les informations sont consultables, lorsque la case "**unit. fonc.**" de la barre d'outil est cochée. Une fenêtre s'ouvre simultanément à la fenêtre de sélection de parcelle, elle permet de sélectionner sur le plan les parcelles composant l'unité foncière.
 
-## La Liste des propriétaires
-La liste des propriétaires est disponible pour les utilisateurs de niveau 2
-Lorsque des propriétaires sont sélectionnés depuis la fenêtre "**liste des propriétaires**" : 
-* Exporter la sélection
-* Cliquer sur "**fonctions avancées**" dans la barre d'outil puis "**traitement avancés||propriétaires & copropriétaires| Export liste (.csv)**"
 
 
-## Le plan de situation
 
 
 [Page suivante : <i>Import Export</i>][goto]
