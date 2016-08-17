@@ -104,6 +104,6 @@ Une barre de chargement apparaît pendant la génération du document au format 
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/loadBar.png)
 
->**Informations importantes : 
+>__Informations importantes :__
 >
-> Il est nécessaire de lancer une impression de la demande pour accéder à la génération des documents.**
+> __Il est nécessaire de lancer une impression de la demande pour accéder à la génération des documents.__
