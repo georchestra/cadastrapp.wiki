@@ -29,3 +29,11 @@ La liste des parcelles sélectionnées peut être exportée :
 * depuis la fenêtre "**Sélection de parcelles**" puis le bouton "**Exporter la sélection**"
 * depuis les "**fonctions avancées**" dans la barre d'outil puis "**traitement sélection|parcelles| Export liste .csv**"
 
+
+
+
+
+[Page suivante : <i>Gestion des demandes d'information </i>][goto]
+
+[goto]: Demande-d'informations-foncières
+
