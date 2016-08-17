@@ -1,5 +1,4 @@
-# Demande d'informations foncières
-La demande d'informations foncières s'effectue en appuyant sur le bouton "Demande" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "Demande Informations Foncières" s'ouvre.
+La demande d'informations foncières s'effectue en appuyant sur le bouton "**Demande**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "Demande Informations Foncières" s'ouvre. Cette fenêtre va permettre de saisir les demandes d'informations et de respecter le nombre de demande d'information qu'il est possible de délivrer à un demandeur.
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/newRequestInformation.png)
 
@@ -7,10 +6,10 @@ Pour imprimer un formulaire de demande, il est nécessaire de saisir les informa
 
 ## Identification du demandeur
 La demande d'informations foncières est accessible aux demandeurs suivants :
--	Administration
+- Administration
 -	Particulier détenteur des droits
 -	Particulier agissant en qualité de mandataire
--	Particulier tiers
+- Particulier tiers
 
 En fonction du type de demandeur déclaré, certaines informations sont obligatoires. Si ces informations ne sont pas renseignées, la zone de saisie apparaitra en rouge.
 
@@ -40,18 +39,18 @@ L'objet de la demande peut comporter plusieurs demande d'informations foncières
   * Champs obligatoires pour une demande sur un compte communal : 
      * Enregistrer l'identifiant du compte communal 
   * Champs obligatoires pour une demande sur une parcelle : 
-     * Enregistrer la commune de de la parcelle
+     * Enregistrer la commune de la parcelle
      * Enregistrer la section de la parcelle
      * Enregistrer le numéro de la parcelle 
   * Champs obligatoires pour une demande sur une copropriété : 
      * Enregistrer l'identifiant du compte communal
   * Champs obligatoires pour une demande sur un propriétaire : 
-     * Enregistrer la commune la parcelle
-     * Enregistrer le Nom du propriétaire
+     * Enregistrer la commune de la parcelle
+     * Enregistrer le nom du propriétaire
   * Champs obligatoires pour une demande sur un id-parcellaire : 
      * Enregistrer l'identifiant de la parcelle
   * Champs obligatoires pour une demande sur un lot de copropriété : 
-     * Enregistrer la commune de a parcelle
+     * Enregistrer la commune de la parcelle
      * Enregistrer la section de la parcelle
      * Enregistrer le numéro de la parcelle 
      * Enregistrer le nom d'un copropriétaire
