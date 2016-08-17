@@ -2,7 +2,7 @@
 
 La recherche de propriétaires est accessible à partir du bouton "**Propriétaire**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre ou du menu "Recherches avancées". 
 >Notes :
->La recherche de propriétaires n'est accessible qu'aux utilisateurs connectés et ayant de niveau 1 et 2
+>La recherche de propriétaires n'est accessible qu'aux utilisateurs connectés et de niveau 1 et 2
 
 La recherche de propriétaire peut se faire :
 
