@@ -25,6 +25,6 @@ Il n'y a pas de document pdf généré. Les informations sont consultables, lors
 
 
 
-[Page suivante : <i>Import / Export </i>][goto]
+[Page suivante : <i>Import Export </i>][goto]
 
 [goto]: Import-Export#Import-Export
