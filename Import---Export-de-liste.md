@@ -15,6 +15,7 @@ De même, après avoir effectué une recherche (parcelles ou propriétaires) il 
 > Note : 
 >
 >le séparateur est un point virgule, 
+>
 >le fichier généré doit avoir une taille inférieure à 50 Mo
 
 ### La liste des propriétaires
