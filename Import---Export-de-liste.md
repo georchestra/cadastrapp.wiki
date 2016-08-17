@@ -28,4 +28,3 @@ La liste des parcelles sélectionnées peut être exportée :
 * depuis la fenêtre "**Sélection de parcelles**" puis le bouton "**Exporter la sélection**"
 * depuis les "**fonctions avancées**" dans la barre d'outil puis "**traitement sélection|parcelles| Export liste .csv**"
 
-![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/export_parcelles.png)
