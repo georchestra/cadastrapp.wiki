@@ -1,29 +1,35 @@
-La demande d'informations foncières s'effectue en appuyant sur le bouton "**Demande**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "Demande Informations Foncières" s'ouvre. Cette fenêtre va permettre de saisir les demandes d'informations et de respecter le nombre de demande d'information qu'il est possible de délivrer à un demandeur.
+La demande d'informations foncières s'effectue en appuyant sur le bouton "**Demande**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "**Demande Informations Foncières**" s'ouvre. Cette fenêtre va permettre de saisir les demandes d'informations et de respecter le nombre de demandes d'information qu'il est possible de délivrer à un demandeur.
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/newRequestInformation.png)
 
-Pour imprimer un formulaire de demande, il est nécessaire de saisir les informations sur le demandeur et sur l'objet de la demande au sein de cette fenêtre.
+Pour imprimer un formulaire de demande, il est nécessaire de saisir les informations sur le demandeur (étape 1) et sur l'objet de la demande (étape 2) au sein de cette fenêtre.
 
-## Identification du demandeur
+## Étape 1 : Identification du demandeur
 La demande d'informations foncières est accessible aux demandeurs suivants :
 - Administration
--	Particulier détenteur des droits
--	Particulier agissant en qualité de mandataire
+- Particulier détenteur des droits
+- Particulier agissant en qualité de mandataire
 - Particulier tiers
 
-En fonction du type de demandeur déclaré, certaines informations sont obligatoires. Si ces informations ne sont pas renseignées, la zone de saisie apparaitra en rouge.
+> Note : 
+>
+>En fonction du type de demandeur déclaré, certaines informations sont obligatoires. Si ces informations ne sont pas renseignées, la zone de saisie apparaitra en rouge.
 
-Cliquer dans la zone "Type de demandeur" pour choisir un type de demandeur. 
+Cliquer dans la zone "**Type de demandeur**" pour choisir un type de demandeur. 
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/applicantType.png)
 
-Si le type de demandeur est "_Administration_", "_Particulier détenteur des droits_" ou "_Particulier agissant en qualité de mandataire_", veuillez obligatoirement renseigner les champs suivants : 
+Si le type de demandeur est "_Administration_", "_Particulier détenteur des droits_" ou "_Particulier agissant en qualité de mandataire_", il est obligatoire de renseigner le champ suivant : 
 * Nom
+Les autres champs sont facultatifs.
 
-Si le type de demandeur est "_Particulier tiers_", veuillez obligatoirement renseigner les champs suivants :
+Si le type de demandeur est "_Particulier tiers_", il est obligatoire de renseigner le champ suivant : 
 * CNI
+Les autres champs sont facultatifs.
 
-Un champ obligatoire non renseigné sera signalé en rouge.
+>Note :
+>
+>Un champ obligatoire non renseigné sera signalé en rouge.
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/mandatoryField.png)
 
@@ -31,7 +37,7 @@ Le type de transmission des documents et la demande réalisée sont par défaut 
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/transmissionType.png)
 
-## Objet de la demande
+## Étape 2 : Objet de la demande
 **La saisie d'une demande d'objet n'est disponible qu'après saisie des informations obligatoires sur le demandeur.**
 
 L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type de la demande, il est obligatoire de renseigner certaines informations pour fournir les documents adaptés. 
@@ -68,14 +74,14 @@ Le nombre de demande d'informations foncières est limité en fonction du type d
 
 * Autres demandeurs : 
   * 10 demandes / objet maximum 
-Un message informera l'utilisateur si le nombre de demande autorisé est déjà atteint.
+Un message informera l'utilisateur si le nombre de demandes autorisé est déjà atteint.
 
 ## Annulation de la demande
 Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/cancel.png) en bas de la fenêtre de demande d'informations foncières.
 
 
-## Impression de la demande
-Une fois les informations saisies, appuyer sur "Imprimer la demande" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
+## Étape 3 : Impression de la demande
+Une fois les informations saisies, appuyer sur "**Imprimer la demande**" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
 
 Une barre de chargement apparaît pendant la création du document à imprimer au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document PDF.
 
@@ -86,11 +92,11 @@ Une barre de chargement apparaît pendant la création du document à imprimer a
 Un document sauvegardé peut être généralement retrouvé dans le répertoire de téléchargement de l'ordinateur, couramment accessible de cette manière : 
 * Cliquer sur Poste de travail  et cliquer sur "Téléchargement" dans la partie gauche de la nouvelle fenêtre.
 
-## Génération de document
-une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents"  ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/generateDocument.png).
+## Étape 4 : Génération de document
+Une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "**Générer les documents**"  ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/generateDocument.png).
 Ce bouton est grisé avant la demande d'impression. Sans les droits d'accès suffisants, ce bouton ne sera pas visible.
 
-Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case correspondant au document à obtenir sous chaque objet.
+Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case (ou les cases) correspondant au(x) document(s) à obtenir sous chaque objet.
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/checkBox.png)
 
@@ -98,4 +104,6 @@ Une barre de chargement apparaît pendant la génération du document au format 
 
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/loadBar.png)
 
-**Informations importantes: il est nécessaire de lancer une impression de la demande pour accéder à la génération des documents.**
+>**Informations importantes : 
+>
+> Il est nécessaire de lancer une impression de la demande pour accéder à la génération des documents.**
