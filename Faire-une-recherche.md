@@ -61,10 +61,6 @@ Pour cet onglet il est possible :
 >* Cliquer sur "**Fermer**" pour arrêter la recherche,  et fermer la fenêtre
 
 
- 
-## La recherche de propriétaires
-
-La recherche de propriétaires n'est accessibles qu'aux utilisateurs de niveau 1 et 2
 
 
 [Page suivante : <i>La recherche de propriétaires</i>][goto]
