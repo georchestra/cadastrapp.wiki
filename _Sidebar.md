@@ -27,21 +27,6 @@
       * Plan de situation
   * [Import/Export][importexport]
   * [Demande d'informations foncières][landedRequest]
-
-
-
-
-    * [Se connecter][login]
-    * [Afficher / Masquer la barre outil][displaytool]
-    * [Se déplacer / Zoom][goto]
-    * [Outils de sélection de parcelles][selectiontools]
-    * [Affichage des données cadastrales et/ou foncières][info]
-    * [Faire une recherche][search]
-    * [La recherche de propriétaires][owner]
-    * [Éditer un document][edit]
-    * [Import/Export][importexport]
-    * [Demande d'informations foncières][landedRequest]
-
 [home]: Home
 [adminmanual]: Guide-Administrateur
 [install]: Guide-Administrateur#installation
