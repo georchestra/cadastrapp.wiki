@@ -42,5 +42,5 @@
 [search]: Faire-une-recherche#Faire-une-recherche
 [owner]: La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
 [edit]: %C3%89diter-un-document#%C3%89diter-un-document
-[importexport]: Import-Export
+[importexport]: Import----Export-de-liste
 [landedRequest]: Demande-d%27informations-fonci%C3%A8res
