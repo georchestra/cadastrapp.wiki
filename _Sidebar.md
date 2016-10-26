@@ -1,5 +1,6 @@
 * [Home][home]
 * [Guide Administrateur][adminmanual]
+    * [Versions](https://github.com/georchestra/cadastrapp/wiki/Releases)
     * [Installation][install]
     * [Configuration][config]
 * [Guide Utilisateur][usermanual]
