@@ -1,6 +1,29 @@
 
 # Releases / Versions
 
+## v 1.4 Mai 2017
+
+### Amélioration de l'expérience utilisateur
+
+* Le positionnement par défaut des fenêtres a été optimisé ([#302](https://github.com/georchestra/cadastrapp/issues/302)) et il est maintenant possible de minimiser toutes les fenêtres de cadastrapp afin de retrouver la carte masquée en dessous ou de naviguer entre les différentes fenêtres [#322](https://github.com/georchestra/cadastrapp/issues/322))
+* Ergonomie : il faut maintenant sélectionner une parcelle dans la fenêtre de sélection de parcelles afin de pouvoir réaliser des actions ([#310](https://github.com/georchestra/cadastrapp/issues/310))
+* Si plusieurs fenêtres d'information parcelles étaient ouvertes, la fermeture de la fenêtre de sélection des parcelles laissait toujours une fenêtre ouverte ([#182](https://github.com/georchestra/cadastrapp/issues/182)).
+* Si un contexte / une carte modèle était ajoutée à la carte ou rechargée complètement, la couche applicative des parcelles (qui peut être visible ou masquée selon la configuration) devenait inactive. Ce bogue est résolu avec [#321](https://github.com/georchestra/cadastrapp/issues/321).
+* La liste des copropriétaires sur la fenêtre de recherche des copropriétés ne se réduisait pas après avoir sélectionné un propriétaire ([#152](https://github.com/georchestra/cadastrapp/issues/152)).
+* Un niveau de zoom maximum permet maintenant d'éviter de produire des cartes illisibles ou blanches (selon les réglages des services) dans le visualiseur ([#320](https://github.com/georchestra/cadastrapp/issues/320)). Cette amélioration pour la carte dynamique reste à être transposée sur le bordereau parcellaire.
+
+### Bordereau parcellaire
+
+*
+
+### Relevé de propriété
+
+*
+
+### Pour les administrateurs
+
+* 
+
 ## v 1.3 Novembre 2016
 
 ### Corrections / Améliorations
