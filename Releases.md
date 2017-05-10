@@ -14,15 +14,26 @@
 
 ### Bordereau parcellaire
 
-*
+* Correction d'un bogue qui plaçait dans certains cas la surcouche graphique de sélection de la parcelle en-dessous du fond cadastral ([#173](https://github.com/georchestra/cadastrapp/issues/173))
 
 ### Relevé de propriété
 
-*
+* Suppression d'une information 'ref lot' dans les propriétés bâties qui n'est pas exploitée ([#288](https://github.com/georchestra/cadastrapp/issues/288)).
+* Rajout d'une information 'FP / DP' ([#282](https://github.com/georchestra/cadastrapp/issues/282)) :
+  *  0 = FP = domaine privé qui figure au plan
+  *  1 = DP = domaine privé ou public qui ne figure pas au plan
+* Rajout d'une information sur le taux appliqué pour le ramassage des ordures ménagères ([#281](https://github.com/georchestra/cadastrapp/issues/281)). Les valeurs possibles sont « P » (taux plein) et taux réduits « RA » à « RD ».
+* Rajout de l'information sur l'année de rattachement fiscal. Cette valeur correspond parfois à l'année de mutation de la parcelle ([#311](https://github.com/georchestra/cadastrapp/issues/311)).
+* Mise en forme ([#284](https://github.com/georchestra/cadastrapp/issues/284)).
 
 ### Pour les administrateurs
 
 * 
+
+* Modification des données en base :
+  * arcopoleProprieteNonBatie.sql + qgisProprieteNonBatie.sql par #282
+
+
 
 ## v 1.3 Novembre 2016
 
