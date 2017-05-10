@@ -3,6 +3,8 @@
 
 ## v 1.4 Mai 2017
 
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.4
+
 ### Amélioration de l'expérience utilisateur, évolutions, améliorations
 
 * Le positionnement par défaut des fenêtres a été optimisé ([#302](https://github.com/georchestra/cadastrapp/issues/302)) et il est maintenant possible de minimiser toutes les fenêtres de cadastrapp afin de retrouver la carte masquée en dessous ou de naviguer entre les différentes fenêtres [#322](https://github.com/georchestra/cadastrapp/issues/322))
@@ -44,6 +46,8 @@
 
 
 ## v 1.3 Novembre 2016
+
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.3
 
 ### Corrections / Améliorations
 
