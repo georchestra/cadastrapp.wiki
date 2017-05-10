@@ -3,7 +3,7 @@
 
 ## v 1.4 Mai 2017
 
-### Amélioration de l'expérience utilisateur
+### Amélioration de l'expérience utilisateur, évolutions, améliorations
 
 * Le positionnement par défaut des fenêtres a été optimisé ([#302](https://github.com/georchestra/cadastrapp/issues/302)) et il est maintenant possible de minimiser toutes les fenêtres de cadastrapp afin de retrouver la carte masquée en dessous ou de naviguer entre les différentes fenêtres [#322](https://github.com/georchestra/cadastrapp/issues/322))
 * Ergonomie : il faut maintenant sélectionner une parcelle dans la fenêtre de sélection de parcelles afin de pouvoir réaliser des actions ([#310](https://github.com/georchestra/cadastrapp/issues/310))
@@ -11,6 +11,10 @@
 * Si un contexte / une carte modèle était ajoutée à la carte ou rechargée complètement, la couche applicative des parcelles (qui peut être visible ou masquée selon la configuration) devenait inactive. Ce bogue est résolu avec [#321](https://github.com/georchestra/cadastrapp/issues/321).
 * La liste des copropriétaires sur la fenêtre de recherche des copropriétés ne se réduisait pas après avoir sélectionné un propriétaire ([#152](https://github.com/georchestra/cadastrapp/issues/152)).
 * Un niveau de zoom maximum permet maintenant d'éviter de produire des cartes illisibles ou blanches (selon les réglages des services) dans le visualiseur ([#320](https://github.com/georchestra/cadastrapp/issues/320)). Cette amélioration pour la carte dynamique reste à être transposée sur le bordereau parcellaire.
+* Pour les communes fusionnées et dont le code de commune est maintenu dans les données par la présence d'un préfixe de section, ce dernier est bien pris en compte dans les différentes listes de recherche. Les résultats de recherche sont maintenant cohérents ([#308](https://github.com/georchestra/cadastrapp/issues/308)).
+* **Export de la liste des propriétaires depuis la sélection de parcelles courante** ([#200](https://github.com/georchestra/cadastrapp/issues/200) et [#292](https://github.com/georchestra/cadastrapp/issues/292)).
+* **Possibilité d'imprimer un relevé de propriété pour la parcelle consultée ou pour la totalité des parcelles du propriétaire**
+* Résolution d'un bogue empêchant la recherche de commune avec un nom comportant des accents ([#296](https://github.com/georchestra/cadastrapp/issues/296)).
 
 ### Bordereau parcellaire
 
@@ -26,12 +30,16 @@
 * Rajout de l'information sur l'année de rattachement fiscal. Cette valeur correspond parfois à l'année de mutation de la parcelle ([#311](https://github.com/georchestra/cadastrapp/issues/311)).
 * Mise en forme ([#284](https://github.com/georchestra/cadastrapp/issues/284)).
 
+### Unité foncière
+
+* Si la coche "Unité Foncière" est active dans la barre d'outils, l'affichage d'une fenêtre d'information sur une parcelle ouvre également la fenêtre d'information sur l'unité foncière. Le bouton "Sélectionner toutes les parcelles" produit dorénavant une nouvelle sélection spécifique dans la fenêtre de sélection des parcelles en la création d'un nouvel onglet nommé "UF Sélection" ([#245](https://github.com/georchestra/cadastrapp/issues/245)).
+
+
 ### Pour les administrateurs
 
-* 
-
-* Modification des données en base :
-  * arcopoleProprieteNonBatie.sql + qgisProprieteNonBatie.sql par #282
+* Il vous faut relancer le script de création des vues matérialisées car il y a des modifications.
+* Création d'un job Quartz de suppression de tous les fichiers temporaires (donc essentiellement les fichiers des bordereaux et des relevés de propriété) par [#294](https://github.com/georchestra/cadastrapp/issues/294). Veiller à supprimer les tâches cron système que vous auriez mis en place.
+* Correction des url pour le dépôt Maven ([PR 334](https://github.com/georchestra/cadastrapp/pull/334))
 
 
 
