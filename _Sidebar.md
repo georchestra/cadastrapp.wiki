@@ -1,47 +1,25 @@
-* [Home][home]
-* [Guide Administrateur][adminmanual]
+* [Accueil](https://github.com/georchestra/cadastrapp/wiki/)
+* [Guide Administrateur](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur)
     * [Versions](https://github.com/georchestra/cadastrapp/wiki/Releases)
-    * [Installation][install]
-    * [Configuration][config]
-* [Guide Utilisateur][usermanual]
-  * [Introduction](https://github.com/georchestra/cadastrapp/wiki/Guide-Utilisateur/Introduction)
-  * [Se connecter][login]
-  * [Afficher / Masquer l'outil][displaytool]
-  * [Se déplacer / Zoom][goto]
-  * [Outils de sélection de parcelles][selectiontools]
-  * [Affichage des données cadastrales et/ou foncières][info]
-      * [Info-bulle][info]
-      * [Fiche de données cadastrales][fic]
-      * [Fiche de données foncières][fif]
-  * [Faire une recherche][search]
+    * [Installation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#installation)
+    * [Configuration](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#configuration)
+* [Guide Utilisateur](https://github.com/georchestra/cadastrapp/wiki/Guide-Utilisateur)
+  * [Se connecter](https://github.com/georchestra/cadastrapp/wiki/Se-connecter)
+  * [Charger l'outil](https://github.com/georchestra/cadastrapp/wiki/Charger-l'outil)
+  * [Se déplacer / Zoomer sur la carte](https://github.com/georchestra/cadastrapp/wiki/Se-d%C3%A9placer---Zoomer-sur-la-carte)
+  * [Outils de sélection de parcelles](https://github.com/georchestra/cadastrapp/wiki/Outils-de-s%C3%A9lection-de-parcelles)
+  * [Affichage des données cadastrales et/ou foncières](https://github.com/georchestra/cadastrapp/wiki/Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res)
+      * [Info-bulle](https://github.com/georchestra/cadastrapp/wiki/Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res#linfobulle)
+      * Fiche de données cadastrales
+      * Fiche de données foncières
+  * [Faire une recherche](https://github.com/georchestra/cadastrapp/wiki/Faire-une-recherche)
       * Recherche de parcelle
       * Recherche de propriétaire
-  * [La recherche de propriétaires][owner]
-      * Recherche par nom d'usage ou de naissance
-      * Recherche par compte propriétaire
-      * La recherche de lots de propriétés
-  * [Éditer un document][edit]
+      * Recherche de lots de propriétés
+  * [Éditer un document](https://github.com/georchestra/cadastrapp/wiki/%C3%89diter-un-document)
       * Bordereau parcellaire
       * Relevé de propriété
       * Fiche d'information d'unité foncière
       * Liste des propriétaires
-      * Plan de situation
-  * [Import/Export][importexport]
-  * [Demande d'informations foncières][landedRequest]
-[home]: Home
-[adminmanual]: Guide-Administrateur
-[install]: Guide-Administrateur#installation
-[config]: Guide-Administrateur#configuration
-[usermanual]: Guide-Utilisateur
-[login]: Se-connecter
-[displaytool]: Afficher---Masquer-la-barre-outil
-[goto]: Se-déplacer---Zoom
-[selectiontools]: Outils-de-s%C3%A9lection-de-parcelles#Outils-de--s%C3%A9lection--de--parcelles---Outils-de-sélection-de-parcelles
-[info]: Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res#Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res---Affichage-des-données-cadastrales-et-ou-foncières
-[fic]: Fiche-de-donn%C3%A9es-cadastrales#Fiche-de-donn%C3%A9es-cadastrales
-[fif]: Fiche-de-donn%C3%A9es-fonci%C3%A8res#Fiche-de-donn%C3%A9es-fonci%C3%A8res
-[search]: Faire-une-recherche#Faire-une-recherche
-[owner]: La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
-[edit]: %C3%89diter-un-document#%C3%89diter-un-document
-[importexport]: Import----Export-de-liste
-[landedRequest]: Demande-d%27informations-fonci%C3%A8res
+  * [Import/Export](https://github.com/georchestra/cadastrapp/wiki/Import----Export-de-liste)
+  * [Demande d'informations foncières](https://github.com/georchestra/cadastrapp/wiki/Demande-d'informations-fonci%C3%A8res)
