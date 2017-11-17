@@ -1,6 +1,29 @@
 
 # Releases / Versions
 
+## v 1.5 Novembre 2017
+
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.5
+
+### Prise en compte des évolutions de Majic 2017 sur la révision des locaux professionnels
+
+La version 2017 des fichiers Majic III livrés par la DGFiP incorpore les changements inhérents à la révision de l'évaluation des locaux professionnels. Lire [cet article](https://georezo.net/blog/parcellair/2017/05/18/majic-nouveautes-2017/) et [cet article](https://georezo.net/blog/parcellair/2017/03/24/majic3-reforme-des-valeurs-locatives/).
+
+Ces évolutions concernent la base de données (suppression d'attributs, nouveaux attributs), l'affichage des informations sur les locaux commerciaux dans l'add-on et le relevé de propriété.
+
+**Le relevé de propriété évolue.** Le terme "revenu cadastral" est remplacé par le terme "base d'imposition" en anticipation de la révision future des locaux d'habitation.
+
+### Autres évolutions ou corrections
+
+* Correction d'un bogue : il n'est plus nécessaire de disposer d'un accès CNIL pour pouvoir exporter une liste de parcelles ([#343](https://github.com/georchestra/cadastrapp/issues/343))
+* Divers corrections sur le relevé de propriété ([#271](https://github.com/georchestra/cadastrapp/issues/271))
+
+### Pour les administrateurs
+
+* suite à des retours, musclage de la doc du script de création de la base de données ([commit](https://github.com/georchestra/cadastrapp/commit/6b5e1efa43ecd0029ad9b060912b38f41fdd31f5))
+* ajout du port d'écoute des bases de données source et cible dans le script de création de la base de données ([#346](https://github.com/georchestra/cadastrapp/issues/346))
+* changement de la version de jstools pour le build ([commit](https://github.com/georchestra/cadastrapp/commit/86c6e9f84e10502fa5d49681b771e9fa2ce187c4))
+
 ## v 1.4 Mai 2017
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.4
