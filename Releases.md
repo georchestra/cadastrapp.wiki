@@ -17,12 +17,16 @@ Ces évolutions concernent la base de données (suppression d'attributs, nouveau
 
 * Correction d'un bogue : il n'est plus nécessaire de disposer d'un accès CNIL pour pouvoir exporter une liste de parcelles ([#343](https://github.com/georchestra/cadastrapp/issues/343))
 * Divers corrections sur le relevé de propriété ([#271](https://github.com/georchestra/cadastrapp/issues/271))
+* Harmoniser les noms des colonnes des CSV [#356]
+* Bugs sur sections/parcelles communes fusionnées [#357]
 
 ### Pour les administrateurs
 
 * suite à des retours, musclage de la doc du script de création de la base de données ([commit](https://github.com/georchestra/cadastrapp/commit/6b5e1efa43ecd0029ad9b060912b38f41fdd31f5))
 * ajout du port d'écoute des bases de données source et cible dans le script de création de la base de données ([#346](https://github.com/georchestra/cadastrapp/issues/346))
 * changement de la version de jstools pour le build ([commit](https://github.com/georchestra/cadastrapp/commit/86c6e9f84e10502fa5d49681b771e9fa2ce187c4))
+
+See milestone as well for more information : https://github.com/georchestra/cadastrapp/milestone/3
 
 ## v 1.4 Mai 2017
 
