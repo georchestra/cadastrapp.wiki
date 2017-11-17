@@ -17,8 +17,8 @@ Ces évolutions concernent la base de données (suppression d'attributs, nouveau
 
 * Correction d'un bogue : il n'est plus nécessaire de disposer d'un accès CNIL pour pouvoir exporter une liste de parcelles ([#343](https://github.com/georchestra/cadastrapp/issues/343))
 * Divers corrections sur le relevé de propriété ([#271](https://github.com/georchestra/cadastrapp/issues/271))
-* Harmoniser les noms des colonnes des CSV [#356]
-* Bugs sur sections/parcelles communes fusionnées [#357]
+* Harmoniser les noms des colonnes des CSV ([#356](https://github.com/georchestra/cadastrapp/issues/271))
+* Bugs sur sections/parcelles communes fusionnées ([#357](https://github.com/georchestra/cadastrapp/issues/271))
 
 ### Pour les administrateurs
 
