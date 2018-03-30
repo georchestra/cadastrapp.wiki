@@ -6,6 +6,9 @@ Cadastrapp a une dépendance à geOrchestra en ce qui concerne la gestion de la 
 
 Cadastrapp requiert donc une instance de geOrchestra version 16.12 ou 17.12.
 
+### Un serveur Tomcat 
+
+Il vous faudra installer la webapp de Cadastrapp dans un serveur Tomcat 6 ou supérieur. **Pour des questions de versions de certaines librairies partagées au sein d'un Tomcat, on ne peut pas utiliser un Tomcat utilisé par l'instance geOrchestra.**
 
 ### Des couches de données
 
@@ -24,9 +27,11 @@ Cadastrapp a besoin d'une base de données PostgreSQL version 9.4 ou supérieure
 Il est possible d'utiliser le même serveur PostgreSQL que l'instance geOrchestra.
 
 
-### Un serveur Tomcat 
+### Des données cadastrales
 
-Il vous faudra installer la webapp de Cadastrapp dans un serveur Tomcat 6 ou supérieur. **Pour des questions de versions de certaines librairies partagées au sein d'un Tomcat, on ne peut pas utiliser un Tomcat utilisé par l'instance geOrchestra.**
+La préparation et la disponibilité des données cadastrales est hors du périmètre de Cadastrapp. Vous devez permettre au serveur PostgreSQL et aux scripts de création et de chargement des données de pouvoir accéder aux données qui sont généralement stockées sur un autre serveur ou une autre base de données PostgreSQL.
+
+Ces données sont généralement créées en traitant les fichiers EDIGEO et Majic III fournis par la DGFiP. Vous avez le choix entre 2 outils et donc 2 modèles de données : le plugin Cadastre de QGIS ou le module Cadastre de arcOpole.
 
 
 ## Installation
