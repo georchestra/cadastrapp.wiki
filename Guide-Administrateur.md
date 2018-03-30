@@ -1,4 +1,33 @@
-Ce document décrit les fonctions accessibles à un administrateur.
+## Prérequis
+
+### Une instance geOrchestra
+
+Cadastrapp a une dépendance à geOrchestra en ce qui concerne la gestion de la sécurité (_via_ des en-têtes HTTP spécifiques) et donc la gestion des accréditations des utilisateurs aux données à caractère personnel de la matrice foncière du cadastre.
+
+Cadastrapp requiert donc une instance de geOrchestra version 16.12 ou 17.12.
+
+
+### Des couches de données
+
+Il est fortement recommandé de mettre en place un fond de plan cadastral assez complet pour que les utilisateurs bénéficient d'une expérience satisfaisante dans l'exploitation des données cadastrales. Vous trouverez [ici](https://github.com/georchestra/cadastrapp/tree/master/geoserver-workspace) des _workspaces_ complets pour démarrer rapidement.
+
+Ce fond de plan cadastral devra être publié en WMS et WMTS. WMTS pour un chargement rapide dans le visualiseur depuis une carte modèle et [WMS pour la production des documents PDF](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L46) créés par Cadastrapp.
+
+Il faudra également publier deux couches applicatives en WMS et WFS qui sont utilisées par l'addon : 
+* 1 pour les [parcelles cadastrale](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L58)
+* 1 pour les unités foncières
+
+### Une base PostgreSQL 
+
+Cadastrapp a besoin d'une base de données PostgreSQL version 9.4 ou supérieure avec l'extension DBlink.
+
+Il est possible d'utiliser le même serveur PostgreSQL que l'instance geOrchestra.
+
+
+### Un serveur Tomcat 
+
+Il vous faudra installer la webapp de Cadastrapp dans un serveur Tomcat 6 ou supérieur. **Pour des questions de versions de certaines librairies partagées au sein d'un Tomcat, on ne peut pas utiliser un Tomcat utilisé par l'instance geOrchestra.**
+
 
 ## Installation
 
@@ -6,14 +35,11 @@ Ce module est composé de deux parties, un partie cliente dont le guide d'instal
 
 https://github.com/georchestra/cadastrapp/blob/master/addons/cadastrapp/README.md
 
-Et une partie serveur dont le guide d'installation est diponible ici.
+Et une partie serveur dont le guide d'installation est disponible ici : https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/README.md
 
-https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/README.md
+Cette application a été développée sous la forme d'un addon + une webapp.
 
-Cette application a été développée sous la forme d'un addon + une webapp pour la version 15.06 de Georchestra.
-
-L'installation de la base de données est expliquée ici 
-https://github.com/georchestra/cadastrapp/blob/master/script/README.md
+L'installation de la base de données est expliquée ici : https://github.com/georchestra/cadastrapp/blob/master/script/README.md
 
 
 ## Configuration
@@ -30,20 +56,19 @@ Un filtre sur les droits CNIL avec deux niveaux et un filtre géographique
 
 ##### Niveaux de droits
 
-Anonyme : Accès aux infos publiques sur les parcelles
-
-CNIL1 : Anonyme + Visibilité des noms de propriétaires
-
-CNIL2 : CNIL1 + Visibilité des données de taxation
+* Anonyme : Accès aux infos publiques sur les parcelles
+* CNIL1 : Anonyme + Visibilité des noms de propriétaires
+* CNIL2 : CNIL1 + Visibilité des données de taxation
 
 ##### Gestion des droits géographiques
 
-La mise en place du filtre géographique est disponible ici:
+La mise en place du filtre géographique est disponible ici : https://github.com/georchestra/cadastrapp/blob/master/script/commun/user/README.md
 
-https://github.com/georchestra/cadastrapp/blob/master/script/commun/user/README.md
 
 ## Purge
 
 Les fichiers générés par l'application sont déposés dans le répertoire 'tempFolder' paramétré dans le fichier cadastrapp.properties.
+
 Ces fichiers sont supprimés à chaque redémarrage de la JVM. 
+
 Ces fichiers peuvent aussi être purgés à la main, ou par un script que vous pouvez créer.
