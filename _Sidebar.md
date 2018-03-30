@@ -1,6 +1,7 @@
 * [Accueil](https://github.com/georchestra/cadastrapp/wiki/)
+* [Versions](https://github.com/georchestra/cadastrapp/wiki/Releases)
 * [Guide Administrateur](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur)
-    * [Versions](https://github.com/georchestra/cadastrapp/wiki/Releases)
+    * [Prérequis](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#pr%C3%A9requis)
     * [Installation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#installation)
     * [Configuration](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#configuration)
 * [Guide Utilisateur](https://github.com/georchestra/cadastrapp/wiki/Guide-Utilisateur)
