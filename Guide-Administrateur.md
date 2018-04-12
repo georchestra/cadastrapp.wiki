@@ -78,14 +78,12 @@ Ces fichiers sont supprimés à chaque redémarrage de la JVM.
 
 Ces fichiers peuvent aussi être purgés à la main, ou par un script que vous pouvez créer.
 
-Depuis la version 1.5, l'ordonnanceur Quartz va supprimer l'ensemble des fichiers du répertoire temporaire, et ce en fonction de la configuration des paramètres 
+Depuis la version 1.5, l'ordonnanceur Quartz va supprimer l'ensemble des fichiers du répertoire temporaire, et ce en fonction de la configuration de deux paramètres du fichier cadastrapp.properties
 
-# Number of hours before purging temp file
-purge.hours=24
-# Cron expression to launch the purge job
-# See http://www.quartz-scheduler.org/documentation/quartz-2.x/tutorials/crontrigger.html for example
-purge.cronExpression=0 0 * * * ?
+`purge.hours=24`
+qui correspond aux nombres d'heures à partir du quel un fichier peut être supprimé
+et 
+`purge.cronExpression=0 0 * * * ?`
+Qui correspond à quand le processus de vérification et suppression doit être lancé.
 
-Du fichier cadastrapp.properties
-
-Par défaut, toutes les heures, un processus va supprimer tous les fichiers qui ont plus de 24 h dans le répertoire temporaire.
+Dans l'exemple ici, toutes les heures, un processus va supprimer tous les fichiers qui ont plus de 24 h dans le répertoire temporaire.
