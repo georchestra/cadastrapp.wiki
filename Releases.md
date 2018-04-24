@@ -1,6 +1,22 @@
 
 # Releases / Versions
 
+## v 1.6 Avril 2018 (non réalisée)
+
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
+
+### Nouveautés
+
+* La recherche sur les parcelles portent désormais sur les parcelles de la matrice (données MAJIC III) et sur les parcelle figurant au plan (données EDIGEO) ([#201](https://github.com/georchestra/cadastrapp/issues/201))
+
+
+### Autres évolutions ou corrections
+
+* Amélioration de la qualité de la carte affichée dans le bordereau parcellaire ([#286](https://github.com/georchestra/cadastrapp/issues/286)). Il est maintenant possible pour un administrateur de changer la résolution de l'image générée par le GeoServer. Les réglages se font dans le [cadastrapp.propreties](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L31-L36).
+
+
+### Pour les administrateurs
+
 ## v 1.5 Novembre 2017
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.5
