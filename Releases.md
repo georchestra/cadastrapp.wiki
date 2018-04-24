@@ -7,11 +7,12 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
 
 ### Nouveautés
 
+TODO : pdf / csv
+
 * La recherche sur les parcelles portent désormais sur les parcelles de la matrice (données MAJIC III) et sur les parcelle figurant au plan (données EDIGEO) ([#201](https://github.com/georchestra/cadastrapp/issues/201))
 * Il est maintenant possible de faire un export des données qui apparaissent dans le relevé de propriété. Un relevé de propriété comportant 3 parties distinctes (propriétaires, parcelles bâties, parcelles non bâties), Cadastrapp va générer 3 fichiers CSV regroupés dans un fichier ZIP ([#378](https://github.com/georchestra/cadastrapp/issues/378))
 * Une toute nouvelle fiche d'information foncière plus complète fait son apparition. L'impression est prise en charge directement par le navigateur ([#243](https://github.com/georchestra/cadastrapp/issues/243)). Il est possible d'exporter les données de l'unité foncière en CSV ([#392](https://github.com/georchestra/cadastrapp/issues/392)).
-* Liste des lots et des locaux TODO
-
+* Dans l'onglet bâtiment de la fiche d'information sur une parcelle : rajout d'un bouton qui permet de consulter la liste des lots et des locaux qui composent une copropriété. Cette liste est générée en PDF ou sous la forme d'un export CSV ([#371](https://github.com/georchestra/cadastrapp/issues/371)).
 
 
 ### Autres évolutions ou corrections
@@ -29,6 +30,7 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
 * Des précisions ont été apportées dans [la documentation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#purge) sur la méthode de purge automatique des fichiers générés par la webapp sur le serveur ([#345](https://github.com/georchestra/cadastrapp/issues/345)).
 * Rajout d'indexes sur les tables uf_parcelle, proprietebatie et proprietaire ([#381](https://github.com/georchestra/cadastrapp/issues/381))
 * Correction de la méthode getProprietairesByParcelles dans l'API ([#373](https://github.com/georchestra/cadastrapp/issues/373))
+
 
 
 ## v 1.5 Novembre 2017
