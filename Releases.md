@@ -8,14 +8,28 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
 ### Nouveautés
 
 * La recherche sur les parcelles portent désormais sur les parcelles de la matrice (données MAJIC III) et sur les parcelle figurant au plan (données EDIGEO) ([#201](https://github.com/georchestra/cadastrapp/issues/201))
+* Il est maintenant possible de faire un export des données qui apparaissent dans le relevé de propriété. Un relevé de propriété comportant 3 parties distinctes (propriétaires, parcelles bâties, parcelles non bâties), Cadastrapp va générer 3 fichiers CSV regroupés dans un fichier ZIP ([#378](https://github.com/georchestra/cadastrapp/issues/378))
+* Une toute nouvelle fiche d'information foncière plus complète fait son apparition. L'impression est prise en charge directement par le navigateur ([#243](https://github.com/georchestra/cadastrapp/issues/243)). Il est possible d'exporter les données de l'unité foncière en CSV ([#392](https://github.com/georchestra/cadastrapp/issues/392)).
+* Liste des lots et des locaux TODO
+
 
 
 ### Autres évolutions ou corrections
 
-* Amélioration de la qualité de la carte affichée dans le bordereau parcellaire ([#286](https://github.com/georchestra/cadastrapp/issues/286)). Il est maintenant possible pour un administrateur de changer la résolution de l'image générée par le GeoServer. Les réglages se font dans le [cadastrapp.propreties](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L31-L36).
+* Bordereau parcellaire :
+  * Amélioration de la qualité de la carte affichée dans le bordereau parcellaire ([#286](https://github.com/georchestra/cadastrapp/issues/286)). Il est maintenant possible pour un administrateur de changer la résolution de l'image générée par le GeoServer. Les réglages se font dans le [cadastrapp.propreties](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L31-L36).
+  * La carte occupe désormais tout l'espace disponible et ne dépend plus de la forme de la parcelle ([#335](https://github.com/georchestra/cadastrapp/issues/335)).
+  * Changement de couleur de la flèche nord et de l'échelle graphique.
+* La recherche par le nom de naissance d'un propriétaire est désormais possible dans le module de demande d'informations foncières. Toutefois, sur l'acte administratif à faire signer à l'administré c'est le nom d'usage qui apparaîtra ([#160](https://github.com/georchestra/cadastrapp/issues/160)).
+* La date de dernière mutation d'une parcelle n'est plus une information en accès restreint : tout le monde peut y accéder ([#383](https://github.com/georchestra/cadastrapp/issues/383) et [#385](https://github.com/georchestra/cadastrapp/issues/385)).
 
 
 ### Pour les administrateurs
+
+* Des précisions ont été apportées dans [la documentation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#purge) sur la méthode de purge automatique des fichiers générés par la webapp sur le serveur ([#345](https://github.com/georchestra/cadastrapp/issues/345)).
+* Rajout d'indexes sur les tables uf_parcelle, proprietebatie et proprietaire ([#381](https://github.com/georchestra/cadastrapp/issues/381))
+* Correction de la méthode getProprietairesByParcelles dans l'API ([#373](https://github.com/georchestra/cadastrapp/issues/373))
+
 
 ## v 1.5 Novembre 2017
 
