@@ -29,7 +29,7 @@ D'une manière générale des exports de données en CSV sont maintenant disponi
 
 * Le réglage de la qualité de la carte affichée dans le bordereau parcellaire (voir plus haut) et générée par GeoServer se fait dans le [cadastrapp.propreties](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L31-L36).
 * Des précisions ont été apportées dans [la documentation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#purge) sur la méthode de purge automatique des fichiers générés par la webapp sur le serveur ([#345](https://github.com/georchestra/cadastrapp/issues/345)).
-* Rajout d'indexes sur les tables uf_parcelle, proprietebatie et proprietaire ([#381](https://github.com/georchestra/cadastrapp/issues/381))
+* Rajout d'indexes sur les tables uf_parcelle, proprietebatie, proprietaire, co_propriete_parcelle, proprietenonbatiesufexo, lot et descdependance afin de gagner (beaucoup) en performances sur les bases de données à forte volumétrie ([#381](https://github.com/georchestra/cadastrapp/issues/381) + [6b0dcbe](https://github.com/georchestra/cadastrapp/commit/6b0dcbe8ad04674dab0932788618fa94e04c10cf#diff-6fa15ea89fa45b60666113d927311a78))
 * Correction de la méthode getProprietairesByParcelles dans l'API ([#373](https://github.com/georchestra/cadastrapp/issues/373))
 
 
