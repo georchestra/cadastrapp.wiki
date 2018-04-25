@@ -1,15 +1,15 @@
 
 # Releases / Versions
 
-## v 1.6 Avril 2018 (non réalisée)
+## v 1.6 Avril 2018 (en préparation)
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
 
 ### Nouveautés
 
-TODO : pdf / csv
+D'une manière générale des exports de données en CSV sont maintenant disponibles pour les fonctions qui proposaient déjà des sorties PDF. Les nouvelles fonctionnalités proposent d'emblée les deux formats.
 
-* La recherche sur les parcelles portent désormais sur les parcelles de la matrice (données MAJIC III) et sur les parcelle figurant au plan (données EDIGEO) ([#201](https://github.com/georchestra/cadastrapp/issues/201))
+* La recherche sur les parcelles porte désormais sur les parcelles de la matrice (données MAJIC III) et sur les parcelles figurant au plan (données EDIGEO). On pourra donc trouver et se localiser sur une parcelle du plan mais la fiche d'information sera logiquement vide (pas de correspondance avec la matrice) ([#201](https://github.com/georchestra/cadastrapp/issues/201)).
 * Il est maintenant possible de faire un export des données qui apparaissent dans le relevé de propriété. Un relevé de propriété comportant 3 parties distinctes (propriétaires, parcelles bâties, parcelles non bâties), Cadastrapp va générer 3 fichiers CSV regroupés dans un fichier ZIP ([#378](https://github.com/georchestra/cadastrapp/issues/378))
 * Une toute nouvelle fiche d'information foncière plus complète fait son apparition. L'impression est prise en charge directement par le navigateur ([#243](https://github.com/georchestra/cadastrapp/issues/243)). Il est possible d'exporter les données de l'unité foncière en CSV ([#392](https://github.com/georchestra/cadastrapp/issues/392)).
 * Dans l'onglet bâtiment de la fiche d'information sur une parcelle : rajout d'un bouton qui permet de consulter la liste des lots et des locaux qui composent une copropriété. Cette liste est générée en PDF ou sous la forme d'un export CSV ([#371](https://github.com/georchestra/cadastrapp/issues/371)).
@@ -18,7 +18,7 @@ TODO : pdf / csv
 ### Autres évolutions ou corrections
 
 * Bordereau parcellaire :
-  * Amélioration de la qualité de la carte affichée dans le bordereau parcellaire ([#286](https://github.com/georchestra/cadastrapp/issues/286)). Il est maintenant possible pour un administrateur de changer la résolution de l'image générée par le GeoServer. Les réglages se font dans le [cadastrapp.propreties](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L31-L36).
+  * Amélioration de la qualité de la carte affichée dans le bordereau parcellaire ([#286](https://github.com/georchestra/cadastrapp/issues/286)).
   * La carte occupe désormais tout l'espace disponible et ne dépend plus de la forme de la parcelle ([#335](https://github.com/georchestra/cadastrapp/issues/335)).
   * Changement de couleur de la flèche nord et de l'échelle graphique.
 * La recherche par le nom de naissance d'un propriétaire est désormais possible dans le module de demande d'informations foncières. Toutefois, sur l'acte administratif à faire signer à l'administré c'est le nom d'usage qui apparaîtra ([#160](https://github.com/georchestra/cadastrapp/issues/160)).
@@ -27,6 +27,7 @@ TODO : pdf / csv
 
 ### Pour les administrateurs
 
+* Le réglage de la qualité de la carte affichée dans le bordereau parcellaire (voir plus haut) et générée par GeoServer se fait dans le [cadastrapp.propreties](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L31-L36).
 * Des précisions ont été apportées dans [la documentation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#purge) sur la méthode de purge automatique des fichiers générés par la webapp sur le serveur ([#345](https://github.com/georchestra/cadastrapp/issues/345)).
 * Rajout d'indexes sur les tables uf_parcelle, proprietebatie et proprietaire ([#381](https://github.com/georchestra/cadastrapp/issues/381))
 * Correction de la méthode getProprietairesByParcelles dans l'API ([#373](https://github.com/georchestra/cadastrapp/issues/373))
