@@ -1,7 +1,7 @@
 
 # Releases / Versions
 
-## v 1.6 Avril 2018 (en préparation)
+## v 1.6 Avril 2018
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
 
