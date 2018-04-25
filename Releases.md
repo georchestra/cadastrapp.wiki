@@ -11,7 +11,7 @@ D'une manière générale des exports de données en CSV sont maintenant disponi
 
 * La recherche sur les parcelles porte désormais sur les parcelles de la matrice (données MAJIC III) et sur les parcelles figurant au plan (données EDIGEO). On pourra donc trouver et se localiser sur une parcelle du plan mais la fiche d'information sera logiquement vide (pas de correspondance avec la matrice) ([#201](https://github.com/georchestra/cadastrapp/issues/201)).
 * Il est maintenant possible de faire un export des données qui apparaissent dans le relevé de propriété. Un relevé de propriété comportant 3 parties distinctes (propriétaires, parcelles bâties, parcelles non bâties), Cadastrapp va générer 3 fichiers CSV regroupés dans un fichier ZIP ([#378](https://github.com/georchestra/cadastrapp/issues/378))
-* Une toute nouvelle fiche d'information foncière plus complète fait son apparition. L'impression est prise en charge directement par le navigateur ([#243](https://github.com/georchestra/cadastrapp/issues/243)). Il est possible d'exporter les données de l'unité foncière en CSV ([#392](https://github.com/georchestra/cadastrapp/issues/392)).
+* Une toute nouvelle fiche d'information foncière plus complète fait son apparition. L'impression est prise en charge directement par le navigateur ([#243](https://github.com/georchestra/cadastrapp/issues/243)).
 * Dans l'onglet bâtiment de la fiche d'information sur une parcelle : rajout d'un bouton qui permet de consulter la liste des lots et des locaux qui composent une copropriété. Cette liste est générée en PDF ou sous la forme d'un export CSV ([#371](https://github.com/georchestra/cadastrapp/issues/371)).
 
 
