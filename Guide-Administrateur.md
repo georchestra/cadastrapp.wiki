@@ -12,12 +12,12 @@ Il vous faudra installer la webapp de Cadastrapp dans un serveur Tomcat 6 ou sup
 
 ### Des couches de données
 
-Il est fortement recommandé de mettre en place un fond de plan cadastral assez complet pour que les utilisateurs bénéficient d'une expérience satisfaisante dans l'exploitation des données cadastrales. Vous trouverez [ici](https://github.com/georchestra/cadastrapp/tree/master/geoserver-workspace) des _workspaces_ complets pour démarrer rapidement.
+Il est fortement recommandé de mettre en place un fond de plan cadastral assez complet pour que les utilisateurs bénéficient d'une expérience satisfaisante dans l'exploitation des données cadastrales. Vous trouverez [ici](https://github.com/georchestra/cadastrapp/tree/master/geoserver-workspace) des _workspaces_  GeoServer complets pour démarrer rapidement.
 
 Ce fond de plan cadastral devra être publié en WMS et WMTS. WMTS pour un chargement rapide dans le visualiseur depuis une carte modèle et [WMS pour la production des documents PDF](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L46) créés par Cadastrapp.
 
 Il faudra également publier deux couches applicatives en WMS et WFS qui sont utilisées par l'addon : 
-* 1 pour les [parcelles cadastrale](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L58)
+* 1 pour les [parcelles cadastrales](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L58)
 * 1 pour les unités foncières
 
 ### Une base PostgreSQL 
