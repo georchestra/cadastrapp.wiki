@@ -18,7 +18,7 @@ Ce fond de plan cadastral devra être publié en WMS et WMTS. WMTS pour un charg
 
 Il faudra également publier deux couches applicatives en WMS et WFS qui sont utilisées par l'addon : 
 * 1 pour les [parcelles cadastrales](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L58)
-* 1 pour les unités foncières
+* 1 pour les [unités foncières](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L74)
 
 ### Une base PostgreSQL 
 
