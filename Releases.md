@@ -5,6 +5,7 @@
 
 ### Nouveautés
 
+* Prise en charge partielle des évolutions MAJIC 2018 ([#400](https://github.com/georchestra/cadastrapp/issues/400))
 
 ### Autres évolutions ou corrections
 
@@ -13,6 +14,7 @@
 
 ### Pour les administrateurs
 
+* Mise à jour de Springs : passage de la version x à la version y ([#422](https://github.com/georchestra/cadastrapp/issues/422))
 
 ## v 1.6 Mai 2018
 
