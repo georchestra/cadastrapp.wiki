@@ -1,6 +1,19 @@
 
 # Releases / Versions
 
+## v 1.7 (en cours de dev)
+
+### Nouveautés
+
+
+### Autres évolutions ou corrections
+
+* Correction d'un problème affectant spécifiquement Internet Explorer 11. Un message "GEOR.Addons.Cadastrapp namespace should be defined" apparaissait au chargement de cadastrapp ([#387](https://github.com/georchestra/cadastrapp/issues/387))
+
+
+### Pour les administrateurs
+
+
 ## v 1.6 Mai 2018
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.6
