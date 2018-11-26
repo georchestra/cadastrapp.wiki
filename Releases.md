@@ -1,20 +1,31 @@
 
 # Releases / Versions
 
-## v 1.7 (en cours de dev)
+## v 1.7 décembre 2018 (en cours de dev)
+
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7
 
 ### Nouveautés
 
 * Prise en charge partielle des évolutions MAJIC 2018 ([#400](https://github.com/georchestra/cadastrapp/issues/400))
+* Modification du style de sélection des parcelles par un utilisateur ([#388](https://github.com/georchestra/cadastrapp/issues/388))
 
 ### Autres évolutions ou corrections
 
 * Correction d'un problème affectant spécifiquement Internet Explorer 11. Un message "GEOR.Addons.Cadastrapp namespace should be defined" apparaissait au chargement de cadastrapp ([#387](https://github.com/georchestra/cadastrapp/issues/387))
-
+* Fenêtre de sélection de parcelles : le tri est enfin possible sur les numéros de parcelles ([#107](https://github.com/georchestra/cadastrapp/issues/107))
+* [#289](https://github.com/georchestra/cadastrapp/issues/289) ??
+* Relevé de propriété : la somme des surfaces des propriétés non bâties était vide ([#410](https://github.com/georchestra/cadastrapp/issues/410))
+* bordereau parcellaire : la sélection de la parcelle pouvait ne pas apparaître selon les configurations ([#403](https://github.com/georchestra/cadastrapp/issues/403))
+* Résolution du conflit des couches applicatives de cadastrapp avec l'impression du visualiseur ([#300](https://github.com/georchestra/cadastrapp/issues/300))
 
 ### Pour les administrateurs
 
-* Mise à jour de Springs : passage de la version x à la version y ([#422](https://github.com/georchestra/cadastrapp/issues/422))
+* Mise à jour de Springs : passage de la version 4.1.8 à la version 4.3.20 ([#422](https://github.com/georchestra/cadastrapp/issues/422))
+* vue deschabitation : une correction de la jointure permet de supprimer 30 % d'enregistrements inutiles dans la base de données ([#411](https://github.com/georchestra/cadastrapp/issues/411))
+* En complément de ([#300](https://github.com/georchestra/cadastrapp/issues/300)) : meilleure suppression des couches applicatives à la fermeture de l'addon ([PR #405](https://github.com/georchestra/cadastrapp/pull/405))
+* ajout d'un index sur la table v_parcelle_surfc ([PR #409](https://github.com/georchestra/cadastrapp/pull/409))
+
 
 ## v 1.6 Mai 2018
 
