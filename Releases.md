@@ -23,7 +23,7 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7
 
 * Mise à jour de Springs : passage de la version 4.1.8 à la version 4.3.20 ([#422](https://github.com/georchestra/cadastrapp/issues/422))
 * vue deschabitation : une correction de la jointure permet de supprimer 30 % d'enregistrements inutiles dans la base de données ([#411](https://github.com/georchestra/cadastrapp/issues/411))
-* En complément de ([#300](https://github.com/georchestra/cadastrapp/issues/300)) : meilleure suppression des couches applicatives à la fermeture de l'addon ([PR #405](https://github.com/georchestra/cadastrapp/pull/405))
+* En complément de ([#300](https://github.com/georchestra/cadastrapp/issues/300)) : meilleure suppression des couches applicatives à la fermeture de l'addon ([#404](https://github.com/georchestra/cadastrapp/issues/404))
 * ajout d'un index sur la table v_parcelle_surfc ([PR #409](https://github.com/georchestra/cadastrapp/pull/409))
 
 
