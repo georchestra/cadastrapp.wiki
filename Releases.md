@@ -18,6 +18,8 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7
 * Relevé de propriété : la somme des surfaces des propriétés non bâties était vide ([#410](https://github.com/georchestra/cadastrapp/issues/410))
 * bordereau parcellaire : la sélection de la parcelle pouvait ne pas apparaître selon les configurations ([#403](https://github.com/georchestra/cadastrapp/issues/403))
 * Résolution du conflit des couches applicatives de cadastrapp avec l'impression du visualiseur ([#300](https://github.com/georchestra/cadastrapp/issues/300))
+* Modification des mentions légales sur le bordereau parcellaire et le relevé de propriété ([#414](https://github.com/georchestra/cadastrapp/issues/414))
+* Affichage des libellés à la place des codes pour l'état d'entretien d'un local ([#189](https://github.com/georchestra/cadastrapp/issues/189)) et les valeurs de filiation d'une parcelle ([#192](https://github.com/georchestra/cadastrapp/issues/192))
 
 ### Pour les administrateurs
 
