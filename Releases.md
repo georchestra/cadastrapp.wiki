@@ -9,7 +9,7 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7
 
 * Prise en charge partielle des évolutions MAJIC 2018 ([#400](https://github.com/georchestra/cadastrapp/issues/400))
 * Modification du style de sélection des parcelles par un utilisateur ([#388](https://github.com/georchestra/cadastrapp/issues/388))
-* L'utilisateur peut maintenant choisir le fond de plan lors de la génération du bordereau parcellaire ([#436] (https://github.com/georchestra/cadastrapp/issues/436))
+* L'utilisateur peut maintenant choisir le fond de plan lors de la génération du bordereau parcellaire ([#436](https://github.com/georchestra/cadastrapp/issues/436))
 
 ### Autres évolutions ou corrections
 
