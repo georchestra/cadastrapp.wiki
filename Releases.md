@@ -1,9 +1,17 @@
 
 # Releases / Versions
 
+## v 1.7.1 Mars 2018
+
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7.1
+
+### Autres évolutions ou corrections
+
+* Réactivation du service getFic pour l'onglet 1. Ce service a été remplacé par un autre service en version 1.7, mais il faut que les services existants continuent de fonctionner pendant au moins 1 version.
+
 ## v 1.7 décembre 2018
 
-https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-V1.7
 
 ### Nouveautés
 
