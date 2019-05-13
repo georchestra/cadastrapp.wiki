@@ -1,7 +1,28 @@
 
 # Releases / Versions
 
-## v 1.7.1 Mars 2018
+## v 1.8 Mai 2019
+
+### Nouveautés
+
+
+
+### Autres évolutions ou corrections
+
+* Infobulle : correction de l'erreur 500 obtenue par l'infobulle sur une commune en accès non autorisé ([#287](https://github.com/georchestra/cadastrapp/issues/287))
+* Lots : renommage de l'attribut "Numéro Invariant" en "numero_local" ([#444](https://github.com/georchestra/cadastrapp/issues/444))
+* Demande de documents : plus de gel de Mapfishapp sur une demande vide ([#362](https://github.com/georchestra/cadastrapp/issues/362))
+* Correction d'un bogue mineur sur la nouvelle fonction de préférences des styles de sélection ([#447](https://github.com/georchestra/cadastrapp/issues/447))
+* Unité foncière : correction du bogue sur redimensionnement de la fenêtre du navigateur ([#397](https://github.com/georchestra/cadastrapp/issues/397))
+* Correction d'un bogue mineur sur la recherche de propriétaires par lot ([#455](https://github.com/georchestra/cadastrapp/issues/455))
+
+
+### Pour les administrateurs
+
+* Unité foncière : utilisation de la méthode POST au lieu de GET pour récupérer la liste des parcelles par WFS ([#420](https://github.com/georchestra/cadastrapp/issues/420) + [PR #452](https://github.com/georchestra/cadastrapp/pull/452))
+* correction sur la production des paquets debian ([PR #443](https://github.com/georchestra/cadastrapp/pull/443))
+
+## v 1.7.1 Mars 2019
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7.1
 
@@ -9,7 +30,7 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-v1.7.1
 
 * Réactivation du service getFic pour l'onglet 1. Ce service a été remplacé par un autre service en version 1.7, mais il faut que les services existants continuent de fonctionner pendant au moins 1 version.
 
-## v 1.7 décembre 2018
+## v 1.7 Décembre 2018
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-V1.7
 
