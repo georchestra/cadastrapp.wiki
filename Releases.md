@@ -25,7 +25,7 @@
 ### Pour les administrateurs
 
 * Unité foncière : utilisation de la méthode POST au lieu de GET pour récupérer la liste des parcelles par WFS ([#420](https://github.com/georchestra/cadastrapp/issues/420) + [PR #452](https://github.com/georchestra/cadastrapp/pull/452))
-* Suppression des url avec double slashes (//) qui ne passaient plus avec un proxy de sécurité en version 18.12 ([#445](https://github.com/georchestra/cadastrapp/issues/445))
+* Suppression des url avec double slashes (//) qui ne passaient plus avec un proxy de sécurité en version 18.12 ([#445](https://github.com/georchestra/cadastrapp/issues/445)) et externalisation des urls d'appel aux services dans le manifest.json
 * correction sur la production des paquets debian ([PR #443](https://github.com/georchestra/cadastrapp/pull/443))
 
 ## v 1.7.1 Mars 2019
