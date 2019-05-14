@@ -5,21 +5,27 @@
 
 ### Nouveautés
 
-
+* l'attribut parcelle.inspireid est désormais géré directement par le plugin QGIS qui traite les données DGFiP. Il n'est plus nécessaire de lancer spécifiquement la requête dans la mise à jour des données de cadastrapp ([#363](https://github.com/georchestra/cadastrapp/issues/363))
 
 ### Autres évolutions ou corrections
 
+* Bordereau parcellaire : rajout d'un aperçu lors du choix du fond de plan ([#441](https://github.com/georchestra/cadastrapp/issues/441))
 * Infobulle : correction de l'erreur 500 obtenue par l'infobulle sur une commune en accès non autorisé ([#287](https://github.com/georchestra/cadastrapp/issues/287))
 * Lots : renommage de l'attribut "Numéro Invariant" en "numero_local" ([#444](https://github.com/georchestra/cadastrapp/issues/444))
 * Demande de documents : plus de gel de Mapfishapp sur une demande vide ([#362](https://github.com/georchestra/cadastrapp/issues/362))
 * Correction d'un bogue mineur sur la nouvelle fonction de préférences des styles de sélection ([#447](https://github.com/georchestra/cadastrapp/issues/447))
-* Unité foncière : correction du bogue sur redimensionnement de la fenêtre du navigateur ([#397](https://github.com/georchestra/cadastrapp/issues/397))
-* Correction d'un bogue mineur sur la recherche de propriétaires par lot ([#455](https://github.com/georchestra/cadastrapp/issues/455))
+* Unité foncière : 
+  * correction du bogue sur le redimensionnement de la fenêtre du navigateur ([#397](https://github.com/georchestra/cadastrapp/issues/397))
+  * le calcul du pourcentage est maintenant réalisé uniquement sur les données géométriques (surfaces SIG des parcelles et des bâtiments) ([#446](https://github.com/georchestra/cadastrapp/issues/446))
+* Recherche par propriétaire : 
+  * correction d'un bogue affectant la recherche pour des comptes communaux comportant le signe "+" ([#380](https://github.com/georchestra/cadastrapp/issues/380))
+  * correction d'un bogue mineur sur la recherche par lot ([#455](https://github.com/georchestra/cadastrapp/issues/455))
 
 
 ### Pour les administrateurs
 
 * Unité foncière : utilisation de la méthode POST au lieu de GET pour récupérer la liste des parcelles par WFS ([#420](https://github.com/georchestra/cadastrapp/issues/420) + [PR #452](https://github.com/georchestra/cadastrapp/pull/452))
+* Suppression des url avec double slashes (//) qui ne passaient plus avec un proxy de sécurité en version 18.12 ([#445](https://github.com/georchestra/cadastrapp/issues/445))
 * correction sur la production des paquets debian ([PR #443](https://github.com/georchestra/cadastrapp/pull/443))
 
 ## v 1.7.1 Mars 2019
