@@ -3,6 +3,8 @@
 
 ## v 1.8 Mai 2019
 
+https://github.com/georchestra/cadastrapp/tree/Cadastrapp-V1.8
+
 ### Nouveautés
 
 * l'attribut parcelle.inspireid est désormais géré directement par le plugin QGIS qui traite les données DGFiP. Il n'est plus nécessaire de lancer spécifiquement la requête dans la mise à jour des données de cadastrapp ([#363](https://github.com/georchestra/cadastrapp/issues/363))
