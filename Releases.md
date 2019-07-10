@@ -1,9 +1,13 @@
 
 # Releases / Versions
 
-## v 1.8 Mai 2019
+## v 1.8 Juillet 2019
 
 https://github.com/georchestra/cadastrapp/tree/Cadastrapp-V1.8
+
+### IMPORTANT !
+
+Á partir de cette version l'import de données au format arcOpole n'est plus garanti. Les efforts ont porté uniquement sur la source de données cadastrales au format QGIS.
 
 ### Nouveautés
 
@@ -13,6 +17,8 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-V1.8
 
 * Bordereau parcellaire : rajout d'un aperçu lors du choix du fond de plan ([#441](https://github.com/georchestra/cadastrapp/issues/441))
 * Infobulle : correction de l'erreur 500 obtenue par l'infobulle sur une commune en accès non autorisé ([#287](https://github.com/georchestra/cadastrapp/issues/287))
+* Infobulle : message plus explicite en cas de consultation des données sur une commune non autorisée [#287](https://github.com/georchestra/cadastrapp/issues/287))
+* Unité foncière : message plus explicite en cas de consultation des données sur une commune non autorisée [#287](https://github.com/georchestra/cadastrapp/issues/287))
 * Lots : renommage de l'attribut "Numéro Invariant" en "numero_local" ([#444](https://github.com/georchestra/cadastrapp/issues/444))
 * Demande de documents : plus de gel de Mapfishapp sur une demande vide ([#362](https://github.com/georchestra/cadastrapp/issues/362))
 * Correction d'un bogue mineur sur la nouvelle fonction de préférences des styles de sélection ([#447](https://github.com/georchestra/cadastrapp/issues/447))
