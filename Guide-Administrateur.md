@@ -16,7 +16,7 @@ Il est fortement recommandé de mettre en place un fond de plan cadastral assez 
 
 Ce fond de plan cadastral devra être publié en WMS et WMTS. WMTS pour un chargement rapide dans le visualiseur depuis une carte modèle et [WMS pour la production des documents PDF](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L46) créés par Cadastrapp.
 
-Il faudra également publier deux couches applicatives en WMS et WFS qui sont utilisées par l'addon : 
+Il faudra également publier **deux couches applicatives en WMS et WFS et en projection webmercator** (EPSG:3857) qui sont utilisées par l'addon : 
 * 1 pour les [parcelles cadastrales](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L58)
 * 1 pour les [unités foncières](https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/src/main/resources/cadastrapp.properties#L74)
 
