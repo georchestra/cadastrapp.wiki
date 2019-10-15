@@ -4,6 +4,7 @@
     * [Prérequis](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#pr%C3%A9requis)
     * [Installation](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#installation)
     * [Configuration](https://github.com/georchestra/cadastrapp/wiki/Guide-Administrateur#configuration)
+    * [Modèle Qgis](https://github.com/georchestra/cadastrapp/wiki/MCD-Qgis)
 * [Guide Utilisateur](https://github.com/georchestra/cadastrapp/wiki/Guide-Utilisateur)
   * [Se connecter](https://github.com/georchestra/cadastrapp/wiki/Se-connecter)
   * [Charger l'outil](https://github.com/georchestra/cadastrapp/wiki/Charger-l'outil)
