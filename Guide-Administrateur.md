@@ -31,7 +31,7 @@ Il est possible d'utiliser le même serveur PostgreSQL que l'instance geOrchestr
 
 La préparation et la disponibilité des données cadastrales est hors du périmètre de Cadastrapp. Vous devez permettre au serveur PostgreSQL et aux scripts de création et de chargement des données de pouvoir accéder aux données qui sont généralement stockées sur un autre serveur ou une autre base de données PostgreSQL.
 
-Ces données sont généralement créées en traitant les fichiers EDIGEO et Majic III fournis par la DGFiP. Vous devrez utiliser le [plugin Cadastre Qgis](https://github.com/3liz/QgisCadastrePlugin) et son modèle de données associé.
+Ces données sont généralement créées en traitant les fichiers EDIGEO et Majic III fournis par la DGFiP. Vous devrez utiliser le [plugin Cadastre Qgis](https://github.com/3liz/QgisCadastrePlugin) et le modèle de données associé.
 
 
 ## Installation
