@@ -1,4 +1,4 @@
-### Modèle conceptuel de données Qgis
+### Modèle conceptuel de données Qgis 2019
 
 Depuis la version 1.9 de Cadastrapp et la suppression des scripts d'import des données arcOpole, seules les données du modèle Qgis sont importables avec les scripts d'import.
 
