@@ -9,6 +9,7 @@ https://github.com/georchestra/cadastrapp/tree/Cadastrapp-V1.9
 ### Nouveautés
 
 * Prise en charge des évolutions MAJIC 2019 ([#478](https://github.com/georchestra/cadastrapp/issues/478))
+* Les scripts liés à l'import de données au format arcOpole  ont été supprimés
 
 ### Autres évolutions ou corrections
 
