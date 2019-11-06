@@ -4,7 +4,9 @@
 
 Cadastrapp a une dépendance à geOrchestra en ce qui concerne la gestion de la sécurité (_via_ des en-têtes HTTP spécifiques) et donc la gestion des accréditations des utilisateurs aux données à caractère personnel de la matrice foncière du cadastre.
 
-Cadastrapp requiert donc une instance de geOrchestra version 16.12 ou 17.12.
+* Cadastrapp requiert donc une instance de geOrchestra version 16.12 ou 17.12.
+* Cadastrapp requiert une version java >= 1.7
+
 
 ### Un serveur Tomcat 
 
@@ -31,8 +33,10 @@ Il est possible d'utiliser le même serveur PostgreSQL que l'instance geOrchestr
 
 La préparation et la disponibilité des données cadastrales est hors du périmètre de Cadastrapp. Vous devez permettre au serveur PostgreSQL et aux scripts de création et de chargement des données de pouvoir accéder aux données qui sont généralement stockées sur un autre serveur ou une autre base de données PostgreSQL.
 
-Ces données sont généralement créées en traitant les fichiers EDIGEO et Majic III fournis par la DGFiP. A partir de la version 1.9, vous devrez utiliser le [plugin Cadastre Qgis](https://github.com/3liz/QgisCadastrePlugin) et le modèle de données associé.
-
+Ces données sont généralement créées en traitant les fichiers EDIGEO et Majic III fournis par la DGFiP. 
+A partir de la version 1.9 de Cadastrapp : 
+* vous devrez utiliser le [plugin Cadastre Qgis](https://github.com/3liz/QgisCadastrePlugin) version >= 1.8 et le modèle de données associé.
+* vous devrez utiliser les données Majic et EDIGEO version > 2018.
 
 ## Installation
 
