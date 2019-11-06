@@ -3,6 +3,9 @@
 Cadastrapp est l’outil de consultation des données cadastrales fournies par la Direction Générale des Finances Publiques (DGFiP) dans le visualiseur de [geOrchestra](http://www.georchestra.org/fr/projet.html). Il est composé d’un module serveur qui est une API d’accès aux données de la matrice foncière et d’un _add-on_ au visualiseur de geOrchestra.
 l'API peut être utilisée par n'importe quelle application client sous réserve de passer par le système d'authentification de geOrchestra.
 
+![Schema global de Cadastrapp](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/Schema_Cadastrapp_1.9_v1.3.PNG)
+
+
 Ce wiki comporte deux parties :
 * un [Guide administrateur](Guide-Administrateur) pour l'installation et la configuration
 * un [Guide utilisateur](Guide-Utilisateur) qui détaille toute les fonctionnalités de l'application
