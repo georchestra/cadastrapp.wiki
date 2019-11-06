@@ -4,8 +4,8 @@
 
 Cadastrapp a une dépendance à geOrchestra en ce qui concerne la gestion de la sécurité (_via_ des en-têtes HTTP spécifiques) et donc la gestion des accréditations des utilisateurs aux données à caractère personnel de la matrice foncière du cadastre.
 
-* Cadastrapp requiert donc une instance de geOrchestra version 16.12 ou 17.12.
-* Cadastrapp requiert une version java >= 1.7
+* Cadastrapp requiert donc une instance de geOrchestra version > 16.12.
+* Cadastrapp requiert une version java >= 1.7.
 
 
 ### Un serveur Tomcat 
