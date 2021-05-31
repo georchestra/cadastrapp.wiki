@@ -5,10 +5,9 @@ l'API peut être utilisée par n'importe quelle application client sous réserve
 
 ![Schema global de Cadastrapp](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/Schema_Cadastrapp_1.9_v1.3.PNG)
 
+Accèder à la [documentation complète](https://docs.georchestra.org/cadastrapp/latest/).
 
-Ce wiki comporte deux parties :
-* un [Guide administrateur](Guide-Administrateur) pour l'installation et la configuration
-* un [Guide utilisateur](Guide-Utilisateur) qui détaille toute les fonctionnalités de l'application
+L'ancien addon pour mapfishapp à son propre [Guide utilisateur](Guide-Utilisateur), gardé temporairement pour les plateformes l'utilisant encore.
 
 
 ## Sponsors
